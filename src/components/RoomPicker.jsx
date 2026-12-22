@@ -47,6 +47,10 @@ export default function RoomPicker({ onEnter }) {
           separate. Rooms live in this browser only; nothing is uploaded, and
           anyone else opening this page just gets an empty board.
         </p>
+        <p style={{ ...styles.blurb, color: C.dim }}>
+          Off-season: not actively maintained until the 2027 fantasy season.
+          Values are the last 2026 snapshot.
+        </p>
 
         <form
           style={styles.form}

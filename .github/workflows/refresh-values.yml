@@ -12,9 +12,11 @@ on:
         description: "Season to fetch (defaults to the current year)"
         required: false
         type: string
-  schedule:
-    # 09:00 UTC daily through the draft-season months.
-    - cron: "0 9 * * *"
+  # Off-season: the daily schedule is removed until the 2027 season, and the
+  # workflow itself is disabled in the Actions tab. To bring it back, re-enable
+  # the workflow there and restore:
+  #   schedule:
+  #     - cron: "0 9 * * *"   # 09:00 UTC daily through the draft-season months
 
 permissions:
   contents: write

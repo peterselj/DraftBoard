@@ -605,6 +605,7 @@ function Board({ room, onLeave }) {
             {dataMeta?.origin ? ` · ${dataMeta.origin}` : ""}
             {dataMeta?.generated ? ` · updated ${ago(dataMeta.generated)}` : ""}
             {dataMeta?.count ? ` · ${dataMeta.count} players` : ""}
+            {" · off-season, back for 2027"}
           </span>
           <button style={ui.btn} onClick={handleRefresh} disabled={refreshing}>
             <RefreshCw size={14} style={refreshing ? { animation: "spin 1s linear infinite" } : undefined} />

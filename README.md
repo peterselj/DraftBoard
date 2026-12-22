@@ -6,6 +6,11 @@ data on demand.
 
 **Live at [peterselj.github.io/DraftBoard](https://peterselj.github.io/DraftBoard/)**
 
+> **Off-season (since December 2026).** This project isn't actively maintained
+> until the 2027 fantasy season. The site stays up, but the daily value refresh
+> is switched off, so the numbers are the last 2026 snapshot. Issues and pull
+> requests may sit unanswered until then.
+
 ## What it's for
 
 Auction drafts move fast, and two questions matter on every nomination:
